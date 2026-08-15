@@ -11,7 +11,9 @@ cd Grok_Build
 
 ## Projects
 
-Add project folders and notes here as you build.
+| Project | What it is |
+| --- | --- |
+| [`android-podcast-player/`](android-podcast-player/) | **Podcatch** — a native Android podcast player. Kotlin, Jetpack Compose, Media3/ExoPlayer, Room. Background playback with lock-screen controls, offline downloads, feed search and subscription, queue, sleep timer. No account or backend. Open it in Android Studio and run. |
 
 ## License
 
