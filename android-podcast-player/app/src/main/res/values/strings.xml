@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Podcatch</string>
+    <string name="subscribe_in_podcatch">Subscribe in Podcatch</string>
+    <string name="playback_channel_name">Playback</string>
+    <string name="download_channel_name">Downloads</string>
+</resources>
